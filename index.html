@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern CSS Showcase | Antigravity Design</title>
+    <meta name="description"
+        content="A comprehensive showcase of modern CSS features including 3D transforms, P3 colors, container queries, and more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="theme-light">
+    <nav class="navbar">
+        <div class="logo">CSS MASTERCLASS</div>
+        <div class="nav-links">
+            <a href="#grid">Grid</a>
+            <a href="#transforms">3D & Transforms</a>
+            <a href="#container">Container Queries</a>
+            <a href="#layers">Cascade Layers</a>
+            <a href="#colors">P3 & Gradients</a>
+        </div>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+            <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="5"></circle>
+                <line x1="12" y1="1" x2="12" y2="3"></line>
+                <line x1="12" y1="21" x2="12" y2="23"></line>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                <line x1="1" y1="12" x2="3" y2="12"></line>
+                <line x1="21" y1="12" x2="23" y2="12"></line>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+        </button>
+    </nav>
+
+    <main class="container">
+        <header class="hero">
+            <h1 class="gradient-text">The Future of CSS</h1>
+            <p>Experience the power of modern web standards. This page demonstrates cutting-edge CSS features that are
+                redefining web design.</p>
+        </header>
+
+        <!-- CSS Grid Layout Section -->
+        <section id="grid" class="feature-section">
+            <div class="section-header">
+                <h2>01. CSS Grid Layout</h2>
+                <p>Advanced bento-box layouts with <code>grid-template-areas</code> and logical units.</p>
+            </div>
+            <div class="bento-grid">
+                <div class="bento-item wide">
+                    <h3>Responsive Harmony</h3>
+                    <p>Fluid grids that adapt flawlessly.</p>
+                </div>
+                <div class="bento-item tall">
+                    <h3>Vertical Flow</h3>
+                    <p>Spanning multiple rows with ease.</p>
+                </div>
+                <div class="bento-item">
+                    <h3>Small Box</h3>
+                </div>
+                <div class="bento-item">
+                    <h3>Small Box</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3D Transforms & Animations Section -->
+        <section id="transforms" class="feature-section">
+            <div class="section-header">
+                <h2>02. 3D Transforms & Transitions</h2>
+                <p>Interactive 3D depth and hardware-accelerated animations.</p>
+            </div>
+            <div class="demo-flex">
+                <div class="card-3d-wrapper">
+                    <div class="card-3d">
+                        <div class="card-front">
+                            <h3>Hover to Flip</h3>
+                            <span>3D Transform</span>
+                        </div>
+                        <div class="card-back">
+                            <h3>Rear View</h3>
+                            <p>Backface visibility hidden.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="animation-demo">
+                    <div class="floating-sphere"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Container Queries Section -->
+        <section id="container" class="feature-section">
+            <div class="section-header">
+                <h2>03. Container Queries</h2>
+                <p>Responsive logic based on parent size, not just the viewport.</p>
+            </div>
+            <div class="resizable-container">
+                <div class="cq-card">
+                    <div class="cq-image"></div>
+                    <div class="cq-content">
+                        <h3>Smart Component</h3>
+                        <p>This layout changes based on the width of its resizable parent.</p>
+                    </div>
+                </div>
+            </div>
+            <p class="hint">Resize your browser window to see the container query in action (or adjust the container if
+                interactive).</p>
+        </section>
+
+        <!-- P3 Colors & Gradients Section -->
+        <section id="colors" class="feature-section">
+            <div class="section-header">
+                <h2>04. P3 Colors & Gradients</h2>
+                <p>Ultra-vibrant colors for displays that support a wider gamut.</p>
+            </div>
+            <div class="color-grid">
+                <div class="color-box p3">
+                    <span>P3 Pink</span>
+                </div>
+                <div class="color-box srgb">
+                    <span>sRGB Fallback</span>
+                </div>
+                <div class="color-box mesh">
+                    <span>Mesh Gradient</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filters & Glassmorphism Section -->
+        <section id="filters" class="feature-section">
+            <div class="section-header">
+                <h2>05. CSS Filters & Layers</h2>
+                <p>Backdrop filters, blurs, and organized Cascade Layers.</p>
+            </div>
+            <div class="glass-showcase">
+                <div class="glass-card">
+                    <h3>Glassmorphism</h3>
+                    <p><code>backdrop-filter: blur(12px)</code></p>
+                </div>
+                <div class="filter-controls">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=800"
+                        alt="Abstract Art" class="filtered-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Transitions Playground Section -->
+        <section id="transitions" class="feature-section">
+            <div class="section-header">
+                <h2>06. Transitions Playground</h2>
+                <p>Exploring <code>transition-timing-function</code> and property-specific animations.</p>
+            </div>
+            <div class="transition-grid">
+                <div class="transition-demo-item">
+                    <div class="box ease">Ease</div>
+                    <code>cubic-bezier</code>
+                </div>
+                <div class="transition-demo-item">
+                    <div class="box spring">Spring</div>
+                    <code>custom spring</code>
+                </div>
+                <div class="transition-demo-item">
+                    <div class="box steps">Steps</div>
+                    <code>steps(5, end)</code>
+                </div>
+                <div class="transition-demo-item">
+                    <div class="box morph">Morph</div>
+                    <code>border-radius</code>
+                </div>
+            </div>
+        </section>
+
+        <!-- Logical Properties & Layers Section -->
+        <section id="layers" class="feature-section">
+            <div class="section-header">
+                <h2>06. Logical Properties & Cascade Layers</h2>
+                <p>Writing mode agnostic spacing and organized style precedence.</p>
+            </div>
+            <div class="logical-demo">
+                <div class="logical-box">
+                    <code>margin-inline: auto</code>
+                    <code>padding-block: 2rem</code>
+                </div>
+            </div>
+            <div class="layer-info">
+                <code>@layer theme, base, layout, components;</code>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Built with ❤️ and modern CSS.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
